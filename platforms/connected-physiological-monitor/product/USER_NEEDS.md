@@ -6,8 +6,6 @@
 
 # Objective
 
-# Objective
-
 Capture stakeholder needs in a solution-independent manner to establish the product outcomes that the reference platform must enable.
 
 User Needs express stakeholder objectives rather than implementation decisions. They provide the foundation from which engineering disciplines derive System Requirements, Human Factors Engineering activities, System Architecture, Cybersecurity Engineering, Verification Planning, and Validation Planning.
